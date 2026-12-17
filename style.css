@@ -87,6 +87,7 @@ h3{font-weight:600;font-size:1.125rem}
 .products h2{color:var(--red)}
 .head p{color:var(--ink-soft)}
 .products .sub{margin-top:8px}
+.products .warranty{color:var(--red);font-weight:600;font-size:1.15rem}
 .products h3,.gallery h3{margin-top:clamp(36px,4vw,56px)}
 .row{display:grid;grid-template-columns:repeat(12,1fr);row-gap:40px;margin-top:20px}
 .w3{grid-column:span 3}.w4{grid-column:span 4}.w5{grid-column:span 5}
