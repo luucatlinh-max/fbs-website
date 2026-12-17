@@ -62,17 +62,17 @@ h3{font-weight:600;font-size:1.125rem}
 .hero h1>span{display:block;color:var(--red)}
 .hero p{margin-top:18px;max-width:44ch;color:var(--ink-soft)}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.door-wrap{position:relative;justify-self:end;width:min(100%,calc((100vh - var(--bar) - 60px)*1.2384));overflow:hidden}
-.door{position:relative;aspect-ratio:1070/864}
+.door-wrap{position:relative;justify-self:end;width:min(100%,calc((100vh - var(--bar) - 60px)*1.0151));overflow:hidden}
+.door{position:relative;aspect-ratio:944/930}
 .door-frame{width:100%;height:100%}
-.opening{position:absolute;left:29.626%;top:29.861%;width:39.813%;height:60.185%;overflow:hidden;perspective:1100px;background:#1d100b;visibility:hidden}
+.opening{position:absolute;left:29.237%;top:28.495%;width:41.314%;height:62.473%;overflow:hidden;perspective:1100px;background:#1d100b;visibility:hidden}
 .js .opening{visibility:visible;cursor:pointer}
 .opening img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .room{transform:scale(1.08);filter:brightness(.55);transition:transform 1.9s cubic-bezier(.3,.1,.2,1),filter 1.5s}
 .leaf{position:absolute;top:0;width:50%;height:100%;transition:transform 1.9s cubic-bezier(.45,.05,.2,1);backface-visibility:hidden}
 .leaf::after{content:"";position:absolute;inset:0;background:#1d0a06;opacity:0;transition:opacity 1.9s}
-.leaf-l{left:0;transform-origin:0 50%}
-.leaf-r{right:0;transform-origin:100% 50%}
+.leaf-l{left:0;width:50.513%;transform-origin:0 50%}
+.leaf-r{right:0;width:49.487%;transform-origin:100% 50%}
 .open .leaf-l{transform:rotateY(76deg)}
 .open .leaf-r{transform:rotateY(-76deg)}
 .open .leaf::after{opacity:.42}
@@ -187,8 +187,6 @@ dialog::backdrop{background:#1c100b}
   .actions{margin-top:20px}
   .actions .btn{flex:1}
   .btn{padding-inline:18px}
-  /* Phóng gần vào cửa trên màn hình nhỏ */
-  .door{width:136%;margin-left:-17.5%;margin-top:-14%}
   .door-bar{padding-right:14px;font-size:.9rem}
   .row{row-gap:32px}
   .row li{grid-column:span 6}
