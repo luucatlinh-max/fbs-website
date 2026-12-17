@@ -203,6 +203,7 @@ dialog::backdrop{background:#1c100b}
   .row-in svg{height:auto}
   .row strong,.row span{padding-right:14px}
   .photos{gap:8px}
+  .photos a{flex-basis:calc(var(--r)*48%)}
   .photos a.full{flex-basis:100%}
   form,.msg-actions{grid-template-columns:1fr}
   .contact dl>div{grid-template-columns:100px 1fr;gap:12px}
