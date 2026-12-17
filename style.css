@@ -97,6 +97,7 @@ h3{font-weight:600;font-size:1.125rem}
 .row .pic img{display:block;width:100%;height:auto;transition:transform .4s}
 .row a:hover .pic img{transform:scale(1.03)}
 .row .tag{position:absolute;left:8px;bottom:8px;padding:3px 8px;background:rgba(46,28,20,.82);color:#fff;font-weight:400;font-size:.9rem;border-radius:2px}
+.row-in svg{height:auto;aspect-ratio:1.45}
 .row .f{fill:var(--wood-pale);stroke:none;transition:fill .2s}
 .row .g{fill:#f4ece5;stroke:none;transition:fill .2s}
 .row strong,.row span{display:block;padding-right:24px}
@@ -197,7 +198,8 @@ dialog::backdrop{background:#1c100b}
   .row-in .w4{grid-column:1/-1}
   .row svg{height:128px;padding-right:14px}
   .row .pic{margin-right:14px}
-  .row-in .pic{margin-right:0}
+  .row-in .w4 .pic{margin-right:0}
+  .row-in svg{height:auto}
   .row strong,.row span{padding-right:14px}
   .photos{gap:8px}
   .photos a.full{flex-basis:100%}
